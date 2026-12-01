@@ -10,7 +10,7 @@
 
 <a href="https://srotosshini.github.io/portfolio-2026/"><img src="assets/portfolio-button.svg" width="380" alt="visit my portfolio"></a>
 
-<sub><a href="https://srotosshini.github.io/portfolio-2026/">srotosshini.github.io/portfolio-2026</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/nahiyan-srotosshini/">linkedin</a></sub>
+<sub><a href="https://srotosshini.github.io/portfolio-2026/">srotosshini.github.io/portfolio-2026</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/nahiyan-srotosshini/">linkedin</a> &nbsp;·&nbsp; <a href="mailto:mns9929@nyu.edu">mns9929@nyu.edu</a></sub>
 
 </div>
 
@@ -22,7 +22,7 @@ interactive media at nyu abu dhabi, minor in design & engineering. on exchange a
 
 i make browser games and interactive pieces in three.js, unity and p5.js. my current project is snikisnak, a 3-player online stealth game with its own multiplayer server.
 
-looking for a **game dev internship for summer 2027**.
+looking for a **game dev internship for summer 2027**. reach me at [mns9929@nyu.edu](mailto:mns9929@nyu.edu).
 
 <br>
 
