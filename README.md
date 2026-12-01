@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.jpg" width="100%" alt="Srotosshini, written in the sky of Hokusai's The Great Wave off Kanagawa">
+<img src="assets/header.svg" width="100%" alt="Srotosshini, sitting on a cosy cartoon wave">
 
 <br>
 
@@ -140,6 +140,5 @@ looking for a **game dev internship for summer 2027**.
 
 <sub>ty for stopping by (˶ᵔ ᵕ ᵔ˶)</sub>
 
-<sub><i>header: katsushika hokusai, the great wave off kanagawa (c. 1831), public domain</i></sub>
 
 </div>
