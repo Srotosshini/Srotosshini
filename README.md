@@ -38,6 +38,7 @@ looking for a **game dev internship for summer 2027**. reach me at [mns9929@nyu.
       <code>TypeScript</code> <code>three.js</code> <code>Colyseus</code>
       <br><br>
       <a href="https://snikisnak.onrender.com/"><b>▶ play</b></a> &nbsp;·&nbsp; <a href="https://github.com/Srotosshini/SnikiSnak">code</a>
+      <br><sub>free server, so give it ~30s to wake up</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://srotosshini.github.io/red-dot-rescue/"><img src="assets/red-dot-rescue.jpg" alt="Red Dot Rescue: low-poly kittens around a cat tower in a garden"></a>
