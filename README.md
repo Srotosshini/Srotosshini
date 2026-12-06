@@ -18,9 +18,9 @@
 
 ### ✦ about
 
-interactive media at nyu abu dhabi, minor in design & engineering. on exchange at nyu shanghai this semester. from dhaka.
+interactive media at nyu abu dhabi, minor in design & civil engineering. on exchange at nyu shanghai this semester. from dhaka.
 
-i make browser games and interactive pieces in three.js, unity and p5.js. my current project is snikisnak, a 3-player online stealth game with its own multiplayer server.
+i love to make games and interactive pieces in three.js, unity and p5.js. my current project is snikisnak, a 3-player online stealth game with its own multiplayer server.
 
 looking for a **game dev internship for summer 2027**. reach me at [mns9929@nyu.edu](mailto:mns9929@nyu.edu).
 
