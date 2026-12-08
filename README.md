@@ -4,7 +4,7 @@
 
 <br>
 
-**open to summer 2027 game dev internships**
+**open to summer 2027 internships**
 
 <br>
 
